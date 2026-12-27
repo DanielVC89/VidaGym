@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>+Vida Gym: ejercicio a domicilio para adultos mayores</title>
+<meta name="claude:search" content="Landing de planes de ejercicio a domicilio para adultos mayores. Explica beneficios y permite pedir una evaluación gratuita eligiendo comuna, día y hora. Diseño claro en verde petróleo y ámbar, con tarjetas de beneficios que se abren.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--soft:#eef6f4;--ink:#142b28;--mut:#51665f;--pri:#0f6b63;--sun:#f2a541;--line:#d6e6e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.12;margin:0 0 .6em}
+h1{font-size:clamp(2.3rem,7vw,4.2rem)}h2{font-size:clamp(1.7rem,4vw,2.4rem)}h3{font-size:1.2rem;margin-bottom:.3em}
+.w{max-width:960px;margin:auto;padding:0 20px}section{padding:64px 0}.soft{background:var(--soft)}
+nav{display:flex;justify-content:space-between;align-items:center;font-weight:700}nav.w{padding-top:32px}#evaluacion{padding-top:40px;padding-bottom:40px}
+.btn{display:inline-block;background:var(--pri);color:#fff;border:0;border-radius:999px;padding:13px 22px;font:700 1rem 'Plus Jakarta Sans',sans-serif;text-decoration:none;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:default}.sec{background:none;color:var(--pri)}
+p{max-width:65ch}.mut{color:var(--mut)}
+.pair{border-top:1px solid var(--line);padding:22px 0;display:grid;gap:6px 32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.pair p{margin:0}.pair .no{color:var(--mut)}.pair .si{font:600 1.45rem/1.3 'Plus Jakarta Sans',sans-serif;box-shadow:inset 4px 0 var(--sun);padding-left:16px}
+.grid{display:grid;gap:28px 36px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.big{font:700 2.6rem 'Plus Jakarta Sans',sans-serif;color:var(--pri);display:block}
+label{display:block;font-weight:700;font-size:.95rem}
+input,select,textarea{width:100%;margin-top:4px;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-weight:400}
+input[type=checkbox]{width:20px;height:20px;margin:0 8px 0 0;vertical-align:middle}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.f{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 20px}
+.chips button{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer;text-transform:capitalize}
+.chips button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+dialog{border:0;border-radius:14px;padding:24px;max-width:420px;width:calc(100% - 32px);color:var(--ink);background:var(--bg);color-scheme:light}dialog::backdrop{background:#142b2899}
+h1,h2{letter-spacing:-.03em;font-weight:800}
+.hero{display:grid;gap:32px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+svg.ph{display:block;width:100%;height:auto;background:var(--soft);border-radius:24px}
+.cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tile{aspect-ratio:1;display:flex;flex-direction:column;gap:12px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:24px;font:800 1.25rem 'Plus Jakarta Sans',sans-serif;color:var(--ink);text-align:left;cursor:pointer;transition:transform .2s}
+.tile:hover{transform:translateY(-4px)}.tile svg.ph{flex:1;min-height:0;border-radius:14px}.tile span{display:flex;justify-content:space-between;padding:0 6px}.tile span:after{content:"+";color:var(--pri)}
+#info{max-width:560px;max-height:85vh;overflow:auto}#info li{margin-bottom:8px}
+dialog::backdrop{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;list-style:none;padding:0;margin:0 0 24px;font-size:.72rem;text-align:center;color:var(--mut)}
+.steps li{border-top:5px solid var(--line);padding-top:6px}.steps li.done{border-color:var(--pri)}.steps li.now{border-color:#f2a541;color:var(--ink);font-weight:700}
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:800;font-size:1.35rem;margin-bottom:14px;padding:0}
+.opts{display:grid;gap:10px}.two{grid-template-columns:1fr 1fr}
+.opt{position:relative;display:block;cursor:pointer}.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:block;height:100%;padding:14px 16px;border:2px solid var(--line);border-radius:16px;background:#fff;line-height:1.3}
+.opt b{display:block;font-size:1.15rem}.opt small{display:block;font-weight:400;font-size:.85rem;color:var(--mut);margin-top:3px}
+.opt input:checked+span{border-color:var(--pri);background:var(--soft)}.opt input:focus-visible+span{outline:3px solid #f2a541;outline-offset:2px}
+.caps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:8px}
+.caps .opt span{text-align:center;padding:8px 2px;border-radius:999px;font-size:.75rem}.caps .opt b{font-size:1.2rem}
+.caps.h .opt span{padding:10px 2px;font-size:.9rem;font-weight:700}
+.caps .opt input:checked+span{background:var(--pri);color:#fff}.caps input:checked+span small{color:#fff}
+.caps input:disabled+span{opacity:.35;cursor:default}
+.actions{display:flex;justify-content:space-between;gap:12px;margin-top:22px}.actions .btn:last-child{margin-left:auto}
+.plan{border:2px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}.plan p{margin:4px 0}.precio{font-size:2rem;font-weight:800;color:var(--pri)}.pareja{background:var(--soft);border-left:4px solid #f2a541;padding:6px 10px}
+nav{gap:8px}.logo{display:flex;align-items:center;gap:6px;line-height:1.1;white-space:nowrap}.logo b{display:block;font-size:1.3rem;font-weight:800;letter-spacing:-.04em}.logo i{font-style:normal;font-weight:400;color:var(--pri)}.logo small{display:block;font-size:.7rem;color:var(--mut);font-weight:500}
+nav{flex-wrap:wrap}nav>div{display:flex;align-items:center;gap:28px;margin-left:auto}nav .btn.sec{padding-left:0;padding-right:0}@media(max-width:480px){nav>div{gap:16px}}@media(max-width:480px){nav .btn{padding:9px 10px;font-size:.85rem}}
+img.ph{display:block;width:100%;height:auto;border-radius:24px}
+.cards .tile{position:relative;display:block;padding:0;overflow:hidden}
+.cards .tile img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.cards .tile span{position:absolute;left:10px;right:10px;bottom:10px;padding:10px 16px;background:#fffffff0;border-radius:999px}
+[hidden]{display:none!important}@media(max-width:560px){nav.w{flex-wrap:wrap}}
+#perfil{max-width:600px;padding-top:28px}#ficha,#ejercicios{max-width:520px;max-height:85vh;overflow:auto}dl{display:grid;grid-template-columns:1fr 1.3fr;gap:8px 12px}dt{color:var(--mut)}dd{margin:0;font-weight:700}.ses{border-top:1px solid var(--line);padding:10px 0}.ses p{margin:0}#login{display:grid;gap:12px}
+.user{display:flex;align-items:center;gap:14px;margin-bottom:16px}.foto{width:72px;height:72px;flex:none;border-radius:50%;background:var(--soft) center/cover;border:2px solid var(--pri);display:grid;place-items:center;cursor:pointer;font-size:.7rem;color:var(--pri)}.foto input{position:absolute;opacity:0;width:1px;height:1px}.foto:focus-within{outline:3px solid var(--sun)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal h4{grid-column:1/-1;margin:14px 0 4px}.cal i{font-style:normal;text-align:center;font-size:.75rem;font-weight:700;color:var(--mut)}.links{display:flex;gap:4px;margin:0 0 16px -22px}.cita{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}.cita button{background:none;border:0;cursor:pointer;color:#c62828;padding:8px}.cal button{font-family:inherit;font-size:.95rem;font-weight:700;line-height:1.2;min-height:48px;padding:4px 0;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}.cal small{display:block;font-weight:400;font-size:.68rem}.cal button.sel{background:var(--pri);border-color:var(--pri);color:#fff}.cal button.act{outline:3px solid var(--sun)}.cal button:disabled{opacity:.3;cursor:default}
+#aviso{font-weight:700;color:#8a4b00}footer{padding:32px 0;font-size:.85rem;color:var(--mut)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);border-bottom:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 0 #fff,0 6px 24px rgba(20,43,40,.08)}header nav.w{padding-top:14px;padding-bottom:14px}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}@media(max-width:560px){header nav.w{padding-top:8px;padding-bottom:8px}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 120px)}}
+dialog{max-height:calc(100% - 24px)!important;overflow:auto;padding:clamp(14px,2.5vh,24px);font-size:clamp(15px,1.9vh,18px);line-height:1.45}dialog h2{font-size:clamp(1.35rem,3.6vh,2rem)}dialog h2,dialog h3{margin-bottom:.3em}dialog p{margin:.4em 0}dialog .btn{padding:10px 18px}.planes-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}#planes .plan{margin:0;padding:12px;display:flex;flex-direction:column}#planes .pareja{margin-top:auto}#planes .precio{font-size:clamp(1.45rem,3.6vh,2rem);margin:0}#ficha,#ejercicios,#info{max-width:620px}
+</style>
+</head>
+<body>
+<header><nav class="w"><a class="logo" href="#inicio" aria-label="+Vida Gym, ir al inicio" style="text-decoration:none;color:inherit"><span><b><svg width=".62em" height=".62em" viewBox="0 0 10 10" aria-hidden="true" style="margin-right:.08em"><path d="M5 1.2V8.8M1.2 5H8.8" stroke="#0f6b63" stroke-width="2.4" stroke-linecap="round"/></svg>Vida <i>Gym</i></b><small>A domicilio</small></span></a><div><button class="btn sec" type="button" aria-haspopup="dialog" onclick="document.getElementById('planes').showModal()">Planes</button><a class="btn sec" href="#perfil">Mi perfil</a><a class="btn" href="#evaluacion">Evaluación gratis</a></div></nav></header>
+
+<div id="landing">
+<section class="w hero" style="padding-top:40px">
+<div><h1>Gimnasio a domicilio para adultos mayores</h1>
+<p class="mut" style="margin-bottom:4px">Independencia • Seguridad • Confianza • Calidad de vida</p>
+<p class="mut" style="font-size:.85rem;font-style:italic;margin:0">Guiado por un profesor de educación física.</p></div>
+<img class="ph" src="img/portada.jpg" alt="Un profesor acompaña a un adulto mayor que entrena con banda elástica en su casa">
+</section>
+
+
+
+<section class="soft"><div class="w">
+<h2>Por qué entrenar después de los 60</h2>
+<div class="cards">
+<button class="tile" type="button" data-i="0"><img class="ph" src="img/independencia.jpg" alt="Mujer mayor caminando con las bolsas de la compra"><span>Independencia</span></button>
+<button class="tile" type="button" data-i="1"><img class="ph" src="img/seguridad.jpg" alt="Hombre mayor bajando la escalera de su casa"><span>Seguridad</span></button>
+<button class="tile" type="button" data-i="2"><img class="ph" src="img/calidad.jpg" alt="Abuela levantando en brazos a su nieto en el patio"><span>Calidad de vida</span></button>
+</div></div></section>
+
+<template><h3>Independencia</h3><p>La masa y la fuerza muscular bajan con los años, y después de los 60 la pérdida se acelera. La fuerza de piernas, espalda y brazos es la que permite valerse por sí mismo.</p><ul><li>Levantarse de la cama, la silla o el baño.</li><li>Subir escaleras y a la micro.</li><li>Cargar las bolsas, ordenar y vestirse.</li></ul><p><b>Cómo lo trabajamos:</b> sentarse y pararse, bandas elásticas y pesos livianos, avanzando de a poco. La OMS recomienda fortalecer al menos 2 días por semana.</p></template>
+<template><h3>Seguridad</h3><p>Según estimaciones de la OMS, cerca de 1 de cada 3 personas mayores de 65 años se cae al menos una vez al año. Una fractura de cadera puede cambiar por completo su autonomía.</p><ul><li>Los programas de ejercicio reducen las caídas en torno a un 23% (revisión Cochrane, 2019).</li><li>Mejoran el equilibrio y la reacción ante un tropiezo.</li><li>Permiten practicar, con apoyo, cómo pararse desde el suelo.</li></ul><p><b>Cómo lo trabajamos:</b> equilibrio, cambios de dirección y coordinación, siempre con un apoyo cerca. La OMS recomienda hacerlo al menos 3 días por semana.</p></template>
+<template><h3>Calidad de vida</h3><p>Moverse también cuida el corazón, el ánimo y la cabeza.</p><ul><li>Ayuda a controlar la presión y la glicemia.</li><li>Favorece un mejor sueño.</li><li>Reduce síntomas de ansiedad y depresión.</li><li>Apoya la memoria y la concentración.</li></ul><p><b>Cómo lo trabajamos:</b> actividad aeróbica y movilidad a su ritmo. La meta de referencia de la OMS es de 150 a 300 minutos moderados a la semana. Con enfermedades o dolor, conviene consultar antes con su médico.</p></template>
+
+<dialog id="info" aria-label="Más información"><div id="infoBody"></div><button class="btn" type="button" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+
+<section class="w" id="evaluacion">
+<h2 style="margin-bottom:4px">Evaluación gratuita a domicilio</h2>
+<p class="mut" style="margin:0 0 16px">Cinco pasos cortos, sin costo.</p>
+<form id="form" class="card" novalidate>
+<ol class="steps" id="steps" aria-label="Avance"><li>Para quién</li><li>Comuna</li><li>Dirección</li><li>Datos</li><li>Fecha</li></ol>
+<fieldset><legend>¿Para quién es?</legend><div class="opts"><label class="opt"><input type="radio" name="para" value="propio" required><span><b style="font-size:1.45rem">Para mí</b><small>Quiero entrenar</small></span></label><label class="opt"><input type="radio" name="para" value="padres" required><span><b>Para mi papá o mamá</b><small>Completaré la información en su nombre</small></span></label><label class="opt"><input type="radio" name="para" value="familiar" required><span><b>Para otro familiar</b><small>Un abuelo, tío, etc.</small></span></label></div></fieldset>
+<fieldset hidden><legend>¿En qué comuna?</legend><div class="opts two"><label class="opt"><input type="radio" name="comuna" value="Quillota" required><span><b>Quillota</b></span></label><label class="opt"><input type="radio" name="comuna" value="Limache" required><span><b>Limache</b></span></label><label class="opt"><input type="radio" name="comuna" value="Villa Alemana" required><span><b>Villa Alemana</b></span></label><label class="opt"><input type="radio" name="comuna" value="Quilpué" required><span><b>Quilpué</b></span></label><label class="opt"><input type="radio" name="comuna" value="Viña del Mar" required><span><b>Viña del Mar</b></span></label><label class="opt"><input type="radio" name="comuna" value="Concón" required><span><b>Concón</b></span></label><label class="opt"><input type="radio" name="comuna" value="Otra" required><span><b>Otra comuna</b></span></label></div></fieldset>
+<fieldset hidden><legend>Dirección de la visita</legend><div class="opts">
+<label>Calle<input name="calle" required autocomplete="address-line1"></label>
+<label>Numeración<input name="numero" required></label>
+<label>Departamento o casa (opcional)<input name="depto"></label></div></fieldset>
+<fieldset hidden><legend id="datosT">Datos</legend><div class="opts">
+<label>Nombre<input name="nombre" required></label>
+<label>Apellidos<input name="apellidos" required></label>
+<label>Teléfono de contacto<input name="telefono" type="tel" required pattern="[+0-9 ]{8,16}" placeholder="+56 9 1234 5678"></label>
+<label>Email (opcional, recomendado)<input name="correo" type="email" autocomplete="email"></label>
+<label style="font-weight:400"><input type="checkbox" name="consent" required>Autorizo el uso de estos datos para coordinar la evaluación.</label></div></fieldset>
+<fieldset hidden><legend>Elige tu evaluación gratuita</legend><p><b>Fecha</b></p><div id="dias"></div><p><b>Hora</b></p><div class="caps h" id="horas"></div></fieldset>
+<p id="res" role="status"></p>
+<div class="actions"><button class="btn sec" type="button" id="back" hidden>Volver</button><button class="btn" id="next">Continuar</button></div>
+</form>
+</section>
+
+</div>
+<footer class="w">+Vida Gym. Este sitio no reemplaza la indicación médica.</footer>
+
+<dialog id="planes" aria-labelledby="planesT" onclick="if(event.target===this)this.close()" style="max-width:700px;padding:0">
+<div style="padding:clamp(14px,2.5vh,24px)">
+<h2 id="planesT">Planes a domicilio</h2>
+<p class="mut">Sesiones de 1 hora en tu casa. Valores mensuales.</p>
+<div class="planes-grid"><div class="plan"><h3>2 días a la semana</h3><p class="precio">$139.990</p><p>8 sesiones al mes y una rutina simple para un tercer día.</p><p class="pareja">En pareja: $181.990 por los dos</p></div>
+<div class="plan"><h3>3 días a la semana</h3><p class="precio">$189.990</p><p>12 sesiones al mes.</p><p class="pareja">En pareja: $246.990 por los dos</p></div></div>
+<p class="mut">Sin contrato mínimo. La primera evaluación es gratis.</p>
+<p class="mut" style="font-size:.8rem">Puedes pagar con tarjeta de crédito, débito o transferencia.</p>
+<a class="btn" href="#evaluacion" onclick="this.closest('dialog').close()">Agendar evaluación</a> <button class="btn sec" type="button" onclick="this.closest('dialog').close()">Cerrar</button>
+</div>
+</dialog>
+
+<main id="perfil" class="w" hidden>
+<h2>Mi perfil</h2><p class="mut" style="font-size:.8rem">Vista de prueba con datos inventados. Nada se guarda ni se cobra.</p>
+<form id="login"><label>Correo o teléfono<input id="usuario" required></label><label>Clave<input id="clave" type="password" required autocomplete="off"></label><button class="btn">Entrar</button></form>
+<div id="cuenta" hidden>
+<div class="user"><label class="foto" id="foto">Foto<input type="file" id="archivo" accept="image/*" aria-label="Cambiar foto de perfil"></label><div><b>Daniel Vera</b><br><span class="mut">Plan 3 días a la semana</span><br><button type="button" style="background:none;border:0;padding:6px 0;font:700 .9rem 'Plus Jakarta Sans',sans-serif;color:var(--pri);text-decoration:underline;cursor:pointer" onclick="document.getElementById('cuenta').hidden=true;const l=document.getElementById('login');l.reset();l.hidden=false;scrollTo(0,0)">Cerrar sesión</button></div></div>
+<div class="links"><button class="btn sec" type="button" onclick="document.getElementById('ficha').showModal()">Mi ficha</button><button class="btn sec" type="button" onclick="document.getElementById('ejercicios').showModal()">Mis ejercicios</button></div>
+<div class="plan"><p>Vence el <b id="fin"></b></p><p class="mut" id="quedan"></p><button class="btn" type="button" id="pagar">Volver a pagar</button><div id="opciones" class="opts" style="margin-top:12px" hidden></div><p id="pago" role="status"></p></div>
+<h3>Agenda tus clases</h3><p class="mut" style="font-size:.85rem">Toca un día y elige la hora.</p>
+<div class="cal" id="cal"></div><p id="aviso" role="alert"></p><div class="chips" id="hrs"></div><h3 style="margin-top:20px">Mis clases agendadas</h3><div id="mis"></div>
+</div>
+</main>
+
+<dialog id="ficha" aria-labelledby="fichaT"><h3 id="fichaT">Mi ficha</h3><p class="mut" style="font-size:.85rem">Datos de ejemplo. La actualiza tu profesor.</p>
+<dl><dt>Nombre</dt><dd>Daniel Vera</dd><dt>Sexo</dt><dd>Masculino</dd><dt>Edad</dt><dd>68 años</dd><dt>Estatura</dt><dd>1,72 m</dd><dt>Peso</dt><dd>79 kg</dd><dt>Operaciones</dt><dd>Menisco derecho (2018)</dd><dt>Lesiones</dt><dd>Tendinitis en hombro izquierdo</dd><dt>Limitaciones físicas</dt><dd>Evitar saltos y levantar peso sobre la cabeza</dd><dt>Problemas cardíacos</dt><dd>No</dd><dt>Enfermedades crónicas</dt><dd>Sí: hipertensión</dd><dt>Tratamiento controlado</dt><dd>Sí</dd></dl>
+<button class="btn" type="button" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+
+<dialog id="ejercicios" aria-labelledby="ejT"><h3 id="ejT">Mis ejercicios</h3><p class="mut" style="font-size:.85rem">Datos de ejemplo. Los registra tu profesor.</p>
+<p><b>Seguimiento:</b> 8 sesiones en diciembre. Sentarse y pararse (30 s): de 9 a 12 repeticiones.</p>
+<div class="ses"><p><b>23 de diciembre</b></p><p>Sentarse y pararse 3×10, remo con banda 3×12, equilibrio en un pie 3×20 s.</p><p class="mut">Buena técnica, sin dolor.</p></div>
+<div class="ses"><p><b>21 de diciembre</b></p><p>Caminata 10 min, puente de glúteos 3×10, flexión en pared 3×8.</p><p class="mut">Leve molestia en el hombro; se redujo el rango.</p></div>
+<div class="ses"><p><b>18 de diciembre</b></p><p>Subida a escalón 3×8, press con banda 3×10, marcha en línea.</p><p class="mut">Mejoró el equilibrio.</p></div>
+<button class="btn" type="button" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+
+<dialog id="otra">
+<h3>Actualmente funcionamos en las comunas mencionadas</h3>
+<p>¡Pronto abriremos más! Escribe desde qué comuna nos contactas.</p>
+<label>Comuna<input id="sug"></label>
+<p id="gracias" role="status"></p>
+<button class="btn" id="enviar">Enviar sugerencia</button> <button class="btn sec" id="cerrar">Cerrar</button>
+</dialog>
+
+<script>
+// Pega aquí la URL que recibirá los datos (Formspree, Supabase, Apps Script…)
+const ENDPOINT = "";
+const $ = id => document.getElementById(id);
+document.querySelectorAll(".tile").forEach(t=>t.onclick=()=>{$("infoBody").innerHTML=document.querySelectorAll("template")[t.dataset.i].innerHTML;$("info").showModal()});
+$("info").onclick=e=>{if(e.target===$("info"))$("info").close()};
+async function enviar(data){
+  if(!ENDPOINT) return "demo";
+  try{const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});return r.ok?"ok":"error"}catch(e){return "error"}
+}
+const msg={demo:"Vista de prueba: tus datos todavía no se envían a nadie.",error:"No pudimos enviar. Revisa tu conexión e inténtalo otra vez."};
+const sets=[...document.querySelectorAll("fieldset")], f=$("form");
+let step=0;
+const val=n=>new FormData(f).get(n)||"";
+function show(n){
+  step=n; sets.forEach((x,i)=>x.hidden=i!==n);
+  [...$("steps").children].forEach((li,i)=>{li.className=i<n?"done":i===n?"now":"";li.toggleAttribute("aria-current",i===n)});
+  $("back").hidden=!n; $("next").textContent=n===4?"Confirmar evaluación":"Continuar"; $("res").textContent="";
+  $("datosT").textContent=val("para")==="propio"?"Tus datos":"Datos de quien entrenará";
+}
+const FERIADOS=["2027-01-01","2027-03-26","2027-05-21"];
+const radio=(n,v,html,off)=>`<label class="opt"><input type="radio" name="${n}" value="${v}" required ${off?"disabled":""}><span>${html}</span></label>`;
+(function(){
+  const hoy=new Date(); hoy.setHours(12,0,0,0);
+  const d=new Date(hoy); d.setDate(d.getDate()+1); while(!(d.getDay()%6))d.setDate(d.getDate()+1);
+  d.setDate(d.getDate()-d.getDay()+1);
+  const t=o=>d.toLocaleDateString("es-CL",o).replace(".","");
+  let html="";
+  for(let w=0;w<2;w++){html+='<div class="caps">';
+    for(let i=0;i<5;i++){const iso=d.toLocaleDateString("en-CA");
+      html+=radio("dia",iso,`<small>${t({weekday:"short"})}</small><b>${d.getDate()}</b><small>${t({month:"short"})}</small>`,d<=hoy||FERIADOS.includes(iso));
+      d.setDate(d.getDate()+1)}
+    html+="</div>";d.setDate(d.getDate()+2)}
+  $("dias").innerHTML=html;
+  $("horas").innerHTML=[15,16,17,18,19].map(h=>radio("hora",h+":00",h+":00")).join("");
+})();
+f.addEventListener("change",e=>{if(e.target.name==="comuna"&&e.target.value==="Otra"){$("gracias").textContent="";$("otra").showModal()}});
+$("back").onclick=()=>show(step-1);
+f.onsubmit=async e=>{
+  e.preventDefault();
+  const bad=[...sets[step].querySelectorAll("input")].find(i=>!i.checkValidity()||(i.required&&i.type!=="radio"&&i.type!=="checkbox"&&!i.value.trim()));
+  if(bad){$("res").textContent=bad.type==="radio"?"Elige una opción para continuar.":"Revisa los campos obligatorios.";bad.focus();bad.reportValidity();return}
+  if(step===1&&val("comuna")==="Otra"){$("res").textContent="Aún no llegamos a tu comuna.";$("otra").showModal();return}
+  if(step<4){show(step+1);return}
+  $("next").disabled=true;
+  const r=await enviar({tipo:"evaluacion",...Object.fromEntries(new FormData(f))});
+  const fecha=new Date(val("dia")+"T12:00").toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long"});
+  $("res").textContent=r==="ok"?`Listo. Solicitaste tu evaluación el ${fecha} a las ${val("hora")}. Te contactaremos para confirmar.`:r==="demo"?`Elegiste el ${fecha} a las ${val("hora")}. ${msg.demo}`:msg.error;
+  $("next").disabled=r==="ok"; $("back").hidden=r==="ok";
+};
+f.addEventListener("input",()=>{$("next").disabled=false;$("res").textContent=""});
+$("cerrar").onclick=()=>$("otra").close();
+$("enviar").onclick=async()=>{
+  const c=$("sug").value.trim();
+  if(!c){$("gracias").textContent="Escribe una comuna.";return}
+  const r=await enviar({tipo:"sugerencia",comuna:c});
+  $("gracias").textContent=r==="ok"?"¡Gracias! Tomamos nota.":msg[r];
+};
+show(0);
+
+// Mi perfil: demostración sin servidor
+const iso=d=>d.toLocaleDateString("en-CA"), mas=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const HOY=new Date();HOY.setHours(12,0,0,0);
+const largo=d=>d.toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long"});
+const lunes=k=>{const d=new Date(k+"T12:00");return iso(mas(d,-((d.getDay()+6)%7)))};
+let fin=new Date(2027,0,30,12), citas={}, activo="";
+const ACTIVOS=[1,2,3,4,5]; // 0=domingo; lo cambiará el admin
+const may=t=>t[0].toUpperCase()+t.slice(1);
+let plan=3, nuevo=0, corte=fin;
+const maxDe=k=>nuevo&&new Date(k+"T12:00")>corte?nuevo:plan;
+const BASURA='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg>';
+function pintar(){
+  $("fin").textContent=fin.toLocaleDateString("es-CL",{day:"numeric",month:"long",year:"numeric"});
+  $("quedan").textContent=`Te quedan ${Math.max(0,Math.round((fin-HOY)/864e5))} días de plan.`;
+  let h="";const desde=mas(HOY,1);
+  for(let m=new Date(desde.getFullYear(),desde.getMonth(),1,12);m<=fin;m=new Date(m.getFullYear(),m.getMonth()+1,1,12)){
+    h+=`<h4>${may(m.toLocaleDateString("es-CL",{month:"long"}))} ${m.getFullYear()}</h4>`+["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"].map(x=>`<i>${x}</i>`).join("")+"<span></span>".repeat((m.getDay()+6)%7);
+    for(let d=new Date(m);d.getMonth()===m.getMonth();d=mas(d,1)){
+      const k=iso(d),off=d<=HOY||d>fin||!ACTIVOS.includes(d.getDay())||FERIADOS.includes(k);
+      h+=`<button type="button" data-k="${k}" class="${citas[k]?"sel":""} ${k===activo?"act":""}" aria-label="${largo(d)}" aria-pressed="${!!citas[k]}" ${off?"disabled":""}>${d.getDate()}<small>${citas[k]||""}</small></button>`;
+    }
+  }
+  $("cal").innerHTML=h;
+  const dia=k=>may(largo(new Date(k+"T12:00")));
+  $("hrs").innerHTML=activo?`<b style="width:100%">${dia(activo)}: elige la hora</b>`+[15,16,17,18,19].map(x=>`<button type="button" data-h="${x}:00" aria-pressed="${citas[activo]===x+":00"}">${x}:00</button>`).join(""):"";
+  $("mis").innerHTML=Object.keys(citas).sort().map(k=>`<div class="cita"><span>${dia(k)}, ${citas[k]}</span><button type="button" data-del="${k}" aria-label="Eliminar clase del ${dia(k)}">${BASURA}</button></div>`).join("")||'<p class="mut">Aún no tienes clases agendadas.</p>';
+}
+$("login").onsubmit=e=>{e.preventDefault();$("clave").value="";$("login").hidden=true;$("cuenta").hidden=false;pintar()};
+$("cal").onclick=e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k,max=maxDe(k);
+  $("aviso").textContent="";
+  if(!citas[k]&&Object.keys(citas).filter(x=>lunes(x)===lunes(k)).length>=max){activo="";$("aviso").textContent=`Tu plan solo permite ${max} días por semana`}else activo=k;
+  pintar();if(activo)$("hrs").scrollIntoView({block:"nearest"})};
+$("hrs").onclick=e=>{const b=e.target.closest("button");if(!b)return;citas[activo]=b.dataset.h;activo="";pintar()};
+$("mis").onclick=e=>{const b=e.target.closest("[data-del]");if(!b)return;delete citas[b.dataset.del];$("aviso").textContent="";pintar()};
+const PLANES={2:"$139.990",3:"$189.990"};
+$("pagar").onclick=()=>{$("pago").textContent="";$("opciones").hidden=!$("opciones").hidden;
+  const min=nuevo||plan;
+  $("opciones").innerHTML="<b>Elige tu plan para los próximos 30 días</b>"+Object.entries(PLANES).map(([n,p])=>`<button type="button" class="btn" data-p="${n}" ${n<min?"disabled":""}>${n} días a la semana · ${p}${n<min?" (inferior a tu plan)":""}</button>`).join("")};
+$("opciones").onclick=e=>{const b=e.target.closest("[data-p]");if(!b)return;const n=+b.dataset.p;
+  if(n>(nuevo||plan)){corte=fin;nuevo=n}
+  fin=mas(fin>HOY?fin:HOY,30);$("opciones").hidden=true;$("pago").textContent=`Pago simulado: plan de ${n} días renovado por 30 días.`;pintar()};
+$("archivo").onchange=e=>{const a=e.target.files[0];if(!a)return;const r=new FileReader();r.onload=()=>{$("foto").style.backgroundImage=`url(${r.result})`;$("foto").firstChild.textContent=""};r.readAsDataURL(a)};
+function vista(){
+  const h=location.hash.slice(1), p=h==="perfil";
+  $("perfil").hidden=!p; $("landing").hidden=p; document.querySelector("footer").hidden=p;
+  document.querySelectorAll("dialog[open]").forEach(d=>d.close());
+  if(p)scrollTo(0,0); else if(h==="evaluacion")$("evaluacion").scrollIntoView(); else if(h==="inicio")scrollTo(0,0);
+}
+addEventListener("hashchange",vista); vista();
+</script>
+</body>
+</html>
